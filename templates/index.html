@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+    <title> ASCII Art-Web</title>
+</head>
+
+<body>
+    <h2> ASCII-ART-WEB</h2>
+    <form action="/ascii-art" method="POST">
+    <br>
+
+    <textarea
+        id="text"
+        name="text"
+        placeholder="Enter Your Text..."
+        required
+        ></textarea>
+        <br><br>
+
+        <!---Banner Selection-->
+        <label>Select Ascii Style</Select>:</label>
+        <br>
+        <input type="radio" id="standard" name="banner" value="standard" checked>
+        <label for="standard">Standard</label>
+        <br>
+
+        <input type="radio" id="shadow" name="banner" value="shadow">
+        <label for="shadow">shadow</label>
+        <br>
+
+        <input type="radio" id="thinkertoy" name="banner" value="thinkertoy">
+        <label for="thinkertoy">thinkertoy</label>
+        <br>
+        <br>
+
+        <button type="submit"> Sumbit Ascii-Web </button>
+</form>
+
+<hr>
+
+{{if .Result}}
+<h2>Display Result:</h2>
+<pre>{{.Result}}</pre>
+{{end}}
+
+
+</body>
+</html>
